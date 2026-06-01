@@ -1,0 +1,15 @@
+{
+  "name": "workflow",
+  "displayName": "Workflow",
+  "description": "Session journaling and business alignment checks for Claude Code. Keeps a structured JOURNAL.md and living ROADMAP.md across any domain — engineering, design, research, product, and more.",
+  "plugins": [
+    {
+      "name": "workflow",
+      "description": "Session wrap-up journaling and business alignment checks. wrap-up updates JOURNAL.md and ROADMAP.md; align checks current or proposed changes against your goals and customer needs.",
+      "author": { "name": "Patrik Franzen" },
+      "category": "productivity",
+      "keywords": ["journal", "roadmap", "wrap-up", "align", "workflow", "session", "business-alignment"],
+      "source": { "repo": "patrikfranzendennis/workflow-plugin", "ref": "" }
+    }
+  ]
+}
